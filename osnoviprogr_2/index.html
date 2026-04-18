@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Практична робота №2 - Моніторинг підстанції 330/110 кВ
+  </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<header class="header" role="banner">
+  <h1>⚡ Моніторинг підстанції 330/110 кВ</h1>
+  <p>Останнє оновлення: <time id="time" aria-live="polite">--:--:--</time></p>
+</header>
+
+<main class="container" role="main">
+
+  <section class="controls" aria-label="Панель керування">
+    <button id="manualBtn" class="btn">🔄 Оновити</button>
+    <button id="autoBtn" class="btn">▶ Авто</button>
+    <span id="autoState">Вимкнено</span>
+  </section>
+
+  <section class="dashboard" aria-label="Параметри моніторингу">
+
+    <!-- Картка -->
+    <article class="card" aria-live="polite">
+      <h3>Напруга 330 кВ</h3>
+      <div class="value" id="v330">0</div>
+      <div class="status" id="s330">●</div>
+    </article>
+
+    <article class="card">
+      <h3>Напруга 110 кВ</h3>
+      <div class="value" id="v110">0</div>
+      <div class="status" id="s110">●</div>
+    </article>
+
+    <article class="card">
+      <h3>Струм 330 кВ (A)</h3>
+      <div class="value" id="current">0</div>
+      <div class="status" id="scurrent">●</div>
+    </article>
+
+    <article class="card">
+      <h3>Частота (Hz)</h3>
+      <div class="value" id="freq">0</div>
+      <div class="status" id="sfreq">●</div>
+    </article>
+
+    <article class="card">
+      <h3>Стан роз'єднувачів</h3>
+      <div class="value" id="disconnector">—</div>
+    </article>
+
+    <article class="card">
+      <h3>Тиск SF₆ (бар)</h3>
+      <div class="value" id="sf6">0</div>
+      <div class="status" id="ssf6">●</div>
+    </article>
+
+    <article class="card">
+      <h3>Положення РПН</h3>
+      <div class="value" id="tap">0</div>
+    </article>
+
+  </section>
+</main>
+
+<footer class="footer">
+   © 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
